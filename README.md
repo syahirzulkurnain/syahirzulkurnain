@@ -19,15 +19,19 @@ technical explorations and continuous learning.
 - AI-Assisted Security Operations
 - Systems Engineering
 
-## Projects
+## Featured Projects
 
-### Satellite Link Budget Calculator
+### [SatLink Lab — Satellite Communications Engineering Laboratory](https://github.com/syahirzulkurnain/satellite-link-budget)
 
-An engineering tool for satellite communication link
-budget analysis and performance assessment.
+An open-source, offline engineering laboratory for satellite communications training, covering orbital mechanics, satellite geometry, RF link budget analysis and interactive engineering calculations.
 
-**Status:** In Planning
+- 5 interactive link budget labs
+- 29 engineering calculators
+- 125 automated tests
+- Portable Windows application
+- Python | JavaScript | HTML | CSS
+- MIT License
 
----
+**Status:** Released — V1.0.0
 
-*Continuous learning through practical engineering.*
+[View Repository](https://github.com/syahirzulkurnain/satellite-link-budget) | [Download Application](https://github.com/syahirzulkurnain/satellite-link-budget/releases/latest)
