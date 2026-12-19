@@ -1,16 +1,33 @@
-## Hi there 👋
+# Muhammad Syahir Zulkurnain
 
-<!--
-**syahirzulkurnain/syahirzulkurnain** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Satellite Communications | Cybersecurity | Engineering
 
-Here are some ideas to get you started:
+## About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Engineering and technology professional interested in
+satellite communications, cybersecurity and the practical
+application of emerging technologies.
+
+This space documents my engineering projects,
+technical explorations and continuous learning.
+
+## Areas of Interest
+
+- Satellite Communications & RF Engineering
+- Space System Cybersecurity
+- Cyber Resilience
+- AI-Assisted Security Operations
+- Systems Engineering
+
+## Projects
+
+### Satellite Link Budget Calculator
+
+An engineering tool for satellite communication link
+budget analysis and performance assessment.
+
+**Status:** In Planning
+
+---
+
+*Continuous learning through practical engineering.*
