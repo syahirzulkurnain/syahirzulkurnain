@@ -1,4 +1,4 @@
-# Muhammad Syahir Zulkurnain
+# Syahir Zulkurnain
 
 Satellite Communications | Cybersecurity | Engineering
 
