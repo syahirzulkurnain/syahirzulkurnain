@@ -19,6 +19,21 @@ This space documents my engineering projects, technical explorations and continu
 
 ## Featured Projects
 
+### [InferFit — Local AI Model Compatibility Assessment Tool](https://github.com/syahirzulkurnain/inferfit)
+
+An engineering-oriented tool for assessing local AI model compatibility with available computing hardware, showing which models should run well on a given computer rather than simply the largest one that loads.
+
+- 16 local AI models assessed on memory fit, estimated speed and task suitability
+- 38 NVIDIA, AMD and Apple hardware profiles, with sources shown for catalogue figures
+- Rule-based explanations and upgrade advice, with no AI service used
+- Runs locally in the browser, with no account and no data saved or sent
+- 79 automated tests passed
+- JavaScript | HTML | CSS | MIT License
+
+**Status:** Beta — v0.1.3-beta (pre-release). Speeds are estimates based on published results and have not been validated on physical hardware.
+
+[View Repository](https://github.com/syahirzulkurnain/inferfit) | [Release Notes](https://github.com/syahirzulkurnain/inferfit/releases/tag/v0.1.3-beta) | [Download](https://github.com/syahirzulkurnain/inferfit/releases/download/v0.1.3-beta/inferfit-v0.1.3-beta.zip)
+
 ### [PerisaiAwan — VPS Security & VPN Management Toolkit](https://github.com/syahirzulkurnain/PerisaiAwan)
 
 **Secure. Simple. Yours.**
